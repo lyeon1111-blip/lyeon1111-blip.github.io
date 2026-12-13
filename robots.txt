@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lyeon1111-blip.github.io/zero-lab/sitemap.xml
