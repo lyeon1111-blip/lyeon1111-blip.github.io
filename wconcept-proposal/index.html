@@ -461,12 +461,12 @@ button,.btn{user-select:none;-webkit-user-select:none}
 </section>
 
 <section class="calc" id="calc" aria-labelledby="ch">
-  <h2 id="ch" class="a">하루 노출 10만&nbsp;회면<br>리워드를 주고도 <span class="nw">월 828만&nbsp;원</span></h2>
-  <p class="lead a">오늘의혜택 방문 수는 공개되지 않아 범위를 두고 계산했습니다. 막대를 움직이면 하루 노출에 따라 결과가 바뀝니다.</p>
+  <h2 id="ch" class="a">노출 1만&nbsp;회마다<br>리워드를 주고도 <span class="nw">W컨셉에 2.8만&nbsp;원</span></h2>
+  <p class="lead a">오늘의혜택 방문 수는 공개되지 않아 하루 노출은 가정으로 두었습니다. 막대를 움직이면 노출에 따라 한 달 결과가 바뀝니다.</p>
   <div class="calc-g">
     <div>
       <div class="out" aria-live="polite"><span id="o">828</span><small>만 원</small></div>
-      <p class="outcap" id="oc">한 달에 W컨셉에 남는 돈(가정). 매체수익 1,812만&nbsp;원에서 유저 리워드 984만&nbsp;원을 뺀 금액입니다.</p>
+      <p class="outcap" id="oc">한 달에 W컨셉에 남는 돈(가정). 매체수익 1,812만&nbsp;원에서 유저 리워드 984만&nbsp;원을 뺀 금액입니다. 리워드는 W&nbsp;POINT로 나가 W컨셉 안에서만 쓰입니다.</p>
     </div>
     <div class="ctl">
       <label for="r">하루 파트너 미션 노출 <output id="rv" for="r">100,000회</output></label>
@@ -653,7 +653,7 @@ il.querySelectorAll('li').forEach(l=>{const i=+l.dataset.i;l.addEventListener('c
 
 /* calculator */
 const r=document.getElementById('r'),o=document.getElementById('o'),rv=document.getElementById('rv'),oc=document.getElementById('oc'),pb=document.querySelectorAll('.pre button');
-const calc=()=>{const v=+r.value,g=v*30*6039/1000,m=v*30*2759/1000;o.textContent=fmt(m/10000);rv.textContent=fmt(v)+'회';oc.textContent=`한 달에 W컨셉에 남는 돈(가정). 매체수익 ${fmt(g/10000)}만\u00a0원에서 유저 리워드 ${fmt((g-m)/10000)}만\u00a0원을 뺀 금액입니다.`;pb.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v==v))};
+const calc=()=>{const v=+r.value,g=v*30*6039/1000,m=v*30*2759/1000;o.textContent=fmt(m/10000);rv.textContent=fmt(v)+'회';oc.textContent=`한 달에 W컨셉에 남는 돈(가정). 매체수익 ${fmt(g/10000)}만\u00a0원에서 유저 리워드 ${fmt((g-m)/10000)}만\u00a0원을 뺀 금액입니다. 리워드는 W\u00a0POINT로 나가 W컨셉 안에서만 쓰입니다.`;pb.forEach(b=>b.setAttribute('aria-pressed',+b.dataset.v==v))};
 r.addEventListener('input',calc);pb.forEach(b=>b.addEventListener('click',()=>{r.value=b.dataset.v;calc()}));calc();
 
 /* pinned phone swap */
